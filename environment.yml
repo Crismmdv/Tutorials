@@ -1,0 +1,16 @@
+name: binder-env
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - geopandas
+  - shapely
+  - rasterio
+  - pip
+  - pip:
+      - geemap
+      - earthengine-api
